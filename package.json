@@ -1,0 +1,29 @@
+{
+  "name": "dsh-ego-panel",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 右侧栏「ego 浏览器」：助手使用 ego lite 时显示网页实时画面并可直接操作",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ],
+      "platform": "web"
+    }
+  }
+}
